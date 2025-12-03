@@ -1,0 +1,12 @@
+ #!/bin/bash
+
+APP_NAME="MyApplication"
+DEPLOY_DIR="/var/www/myapp"   
+BUILD_DIR="build"             
+LOG_FILE="deploy.log"
+
+echo "No compilation needed (dummy)" 
+
+if [ $? -ne 0 ]; then
+    echo "Compilation failed!"  
+    exit 1
