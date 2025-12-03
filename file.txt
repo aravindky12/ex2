@@ -1,1 +1,5 @@
+<<<<<<< HEAD
 new change
+=======
+conflicting change
+>>>>>>> feature-1
